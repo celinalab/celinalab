@@ -30,7 +30,7 @@ I'm drawn to problems that **quantify uncertainty**: reinsurance pricing, loss r
 **Business & Communication** — Social Venture Entrepreneurship · Business Writing · English Document Planning and Management · Business English for Professional Interaction · Business Computing
 
 #### 💼 Experience
-- **Dior** — Business Analyst Intern (2 months)
+- **Christian Dior Couture** — Intern (Jan–Feb 2026) · competitor analysis, KPI development, CS and sales data analysis
 - **Startup project** — defined the problem and validated the business through customer interviews
 
 #### 🏅 Certifications & Languages

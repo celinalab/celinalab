@@ -30,7 +30,7 @@
 **Business & Communication** — Social Venture Entrepreneurship · Business Writing · English Document Planning and Management · Business English for Professional Interaction · Business Computing
 
 #### 💼 Experience
-- **Dior** — Business Analyst Intern (2 months)
+- **Christian Dior Couture** — Intern (Jan–Feb 2026) · 경쟁사 분석, KPI 개발, CS·매출 데이터 분석
 - **Startup project** — 고객 인터뷰 기반 문제 정의와 사업 검증
 
 #### 🏅 Certifications & Languages
